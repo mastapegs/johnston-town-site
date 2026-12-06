@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router";
+import { BrowserRouter, Navigate, Routes, Route } from "react-router";
 import Layout from "./components/Layout";
 import ErrorBoundary from "./components/ErrorBoundary";
 import DataError from "./components/DataError";
@@ -28,6 +28,10 @@ function App() {
             <Route
               path="directory"
               element={<Directory listings={listings} />}
+            />
+            <Route
+              path="directory/brown-avenue-elementary"
+              element={<Navigate to="/directory/johnston-elementary" replace />}
             />
             <Route
               path="directory/:id"
