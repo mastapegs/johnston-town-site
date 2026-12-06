@@ -589,13 +589,13 @@
     "description": "The district's dedicated Pre-K school serving approximately 144 students. Offers Universal Preschool classrooms and integrated classrooms for children with and without developmental disabilities."
   },
   {
-    "id": "brown-avenue-elementary",
-    "name": "Brown Avenue Elementary School",
+    "id": "johnston-elementary",
+    "name": "Johnston Elementary School",
     "category": "Schools",
-    "address": "14 Brown Ave, Johnston, RI 02919",
-    "phone": "(401) 934-0270",
-    "website": "https://brownave.johnstonschools.org",
-    "description": "Public elementary school (grades 1–5) serving approximately 215 students with a 13:1 student-teacher ratio. Offers Multi Language Learners program and Special Services."
+    "address": "1715 Atwood Ave, Johnston, RI 02919",
+    "phone": "(401) 371-3600",
+    "website": "https://jes.johnstonschools.org",
+    "description": "Johnston public elementary school serving grades 2–5."
   },
   {
     "id": "sarah-dyer-barnes-elementary",
@@ -622,7 +622,7 @@
     "address": "100 Theresa St, Johnston, RI 02919",
     "phone": "(401) 831-4619",
     "website": "https://winsorhill.johnstonschools.org",
-    "description": "Public elementary school (grades 1–5) serving approximately 380 students with a 12:1 student-teacher ratio."
+    "description": "Johnston public elementary school serving kindergarten and first grade."
   },
   {
     "id": "ferri-middle-school",
